@@ -23,5 +23,5 @@ test('submissão completa da prova', async ({ browser }) => {
 
   // Confirmar envio
   // Remover o comentário quando terminar de escrever o código
-  // await expect(page.getByRole('heading', { name: 'Prova enviada!' })).toBeVisible();
+  
 });
